@@ -1,0 +1,5 @@
+![9](http://i.imgur.com/j1YOzh0.jpg)
+
+**[TelematicsRoad](http://mwi.com.sg/telematicshub/)** transportation is a vital network in the modern world as vehicles spend long hours on congested roads in ferrying passengers and goods across the country. While the drivers and passengers are getting connected and staying in touch with the world outside even while on the move, it is but natural that the same technology is being leveraged upon to keep the vehicles connected too. Connected vehicles can be tracked, their vital statistics analysed and important information communicated thus making road travel safer, secure and enjoyable.
+
+**[MWI’s](http://mwi.com.sg)** TelematicsHUB solution is an end-to-end solution for improving the efficiency of vehicle transportation on roads. It provides functions and features targeting not just the fleet management companies but individual vehicle owners who can use some of the features of this solution to improve efficiency of their vehicles and enhance driving experience.
